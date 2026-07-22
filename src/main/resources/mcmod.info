@@ -1,0 +1,16 @@
+[
+{
+  "modid": "wizardry_require",
+  "name": "Wizardry Require",
+  "description": "Mod adding some restrictions to casting spells, so you have to wear at least some magic armour to cast spells.",
+  "version": "1.0.0",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["ZettaSword"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
