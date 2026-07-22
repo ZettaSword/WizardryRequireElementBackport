@@ -22,7 +22,7 @@ apply plugin: 'eclipse'
 apply plugin: 'idea'
 apply plugin: 'maven-publish'
 
-version = '1.0.0'
+version = '1.1.0'
 group = 'zettasword.wizardry_require' // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 archivesBaseName = 'wizardry_require'
 
